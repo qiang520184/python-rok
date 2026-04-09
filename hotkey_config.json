@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "bindings": {
+    "开始录制": "<ctrl>+<shift>+1",
+    "停止录制": "<ctrl>+<shift>+2",
+    "保存脚本": "<ctrl>+<shift>+3",
+    "加载脚本": "<ctrl>+<shift>+4",
+    "播放脚本": "<ctrl>+<shift>+5",
+    "停止播放": "<ctrl>+<shift>+6"
+  }
+}

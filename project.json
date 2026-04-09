@@ -1,0 +1,9 @@
+﻿{
+  "name": "pc-keywizard",
+  "version": "0.1.0",
+  "description": "Desktop mouse/keyboard recorder and player in Python",
+  "python": ">=3.8",
+  "dependencies": [
+    "pynput>=1.7.6"
+  ]
+}
